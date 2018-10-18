@@ -1,4 +1,12 @@
+# European XFEL: The construction and operation of the European XFEL has been entrusted to a non-profit limited liability **company** under German law, the European X-Ray Free-Electron Laser Facility GmbH (European XFEL GmbH).
+## **HR_group**
+    - Phone: +49 40 8998-2844
+    - Fax: +49 40 8998-1905
+    - hr-group@xfel.eu
 ## Useful pages about [XFEL](https://www.xfel.eu/facility/instruments/fxe/index_eng.html)
+    - [Organization](https://www.xfel.eu/sites/sites_custom/site_xfel/content/e35152/e52368/e52370/xfel_file66145/Visio-Organigram180701_eng.pdf)
+        - which shows you all the facility of the XFEL, which is good to have a whole map of all the facilities and headers for all the parts. 
+    
 ## [Groups](https://www.xfel.eu/organization/scientific_and_technical_groups/index_eng.html)
 There is some useful information about each group: Program introduction; Group member; Publication and so on... Personally, **publications** and the description of the instruments or aims are good accesses to have the idea about what field to apply. I also found some **reports** on each site. There are many details that may be helpful. Here is an [EXAMPLE](https://xfel.tind.io/record/573/files/TR-2011-003_CDR_WP85_2011-07-06.pdf) of this kind of reports.
 ### Photon Beam Systems
@@ -23,4 +31,11 @@ There is some useful information about each group: Program introduction; Group m
 1. Detector Development
 2. Advanced Electronics
 3. Control and Analysis Systems
-4. IT and Data Managenment
+    - This is a paper named ["Karabo, the Control and Analysis System for the European XFEL"](https://xfel.tind.io/record/1072)
+    - This is a staff [open position](https://www.xfel.eu/careers/open_positions/index_eng.html?joboffer_details=e66461&record_pos=29). Not for a Ph.D. position, but we can ask the possibility. Nobody will refuse free manpower.
+        - development and support of European XFEL’s distributed control software (SCADA)
+        - collecting requirements, feedbacks, and address to the development team
+        - programming simple python devices in an already developed framework architecture
+        - BSc or **MSc** or Ph.D. degree in Computer Science or similar technical field of study (e.g. Engineering, Physics or Mathematics) as long as it involved architecting and coding software
+        - experience in **scientific experiments** (Beamlines, Photon science, etc.) is an asset
+4. IT and Data Management

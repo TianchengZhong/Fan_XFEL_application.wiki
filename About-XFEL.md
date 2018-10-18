@@ -41,3 +41,11 @@ There is some useful information about each group: Program introduction; Group m
         - BSc or **MSc** or Ph.D. degree in Computer Science or similar technical field of study (e.g. Engineering, Physics or Mathematics) as long as it involved architecting and coding software
         - experience in **scientific experiments** (Beamlines, Photon science, etc.) is an asset
 4. IT and Data Management
+
+## **Persons related to XFEL**
+### Control and Analysis Software Group
+1. Sandor Brockhauser
+    - [researchgate](https://www.researchgate.net/profile/Sandor_Brockhauser)
+### **Detectors**
+1. Steffen Hauf
+    - [researchgate](https://www.researchgate.net/profile/Steffen_Hauf)

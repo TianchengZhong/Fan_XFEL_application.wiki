@@ -1,4 +1,6 @@
+## Useful pages about [XFEL](https://www.xfel.eu/facility/instruments/fxe/index_eng.html)
 ## [Groups](https://www.xfel.eu/organization/scientific_and_technical_groups/index_eng.html)
+There is some useful information about each group: Program introduction; Group member; Publication and so on...
 ### Photon Beam Systems
 1. Undulator Systems
 2. Simulation of Photon Fields
@@ -8,12 +10,12 @@
 6. X-Ray Photon Diagnostics
 7. Photon Systems Project Office
 ### Scientific Instruments and Equipment
-1. Scientific Group FXE
-2. Scientific Group HED
-3. Scientific Group MID
-4. Scientific Group SCS
-5. Scientific Group SPB/SFX
-6. Scientific Group SQS
+1. Scientific Group [FXE](https://www.xfel.eu/facility/instruments/fxe/index_eng.html)
+2. Scientific Group [HED](https://www.xfel.eu/facility/instruments/hed/index_eng.html)
+3. Scientific Group [MID](https://www.xfel.eu/facility/instruments/mid/index_eng.html)
+4. Scientific Group [SCS](https://www.xfel.eu/facility/instruments/scs/index_eng.html)
+5. Scientific Group [SPB/SFX](https://www.xfel.eu/facility/instruments/spb_sfx/index_eng.html)
+6. Scientific Group [SQS](https://www.xfel.eu/facility/instruments/sqs/index_eng.html)
 7. Optical Lasers
 8. Sample Environment
 9. Central Instruments Engineering / Electrical Engineering Task Force

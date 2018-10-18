@@ -11,6 +11,7 @@
     - DL:All year long
 
 3. **Open position for XFEL** : https://www.xfel.eu/careers/open_positions/index_eng.html
-    - MP
-    - 
+    - [Max Plank](https://www.xfel.eu/careers/open_positions/index_eng.html?joboffer_details=e78886&record_pos=25)
+        - [Project](http://www.mpsd.mpg.de/open-phd-projects)
+        
     - DL:02.11.2018

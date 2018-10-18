@@ -1,8 +1,10 @@
 # European XFEL: The construction and operation of the European XFEL has been entrusted to a non-profit limited liability **company** under German law, the European X-Ray Free-Electron Laser Facility GmbH (European XFEL GmbH).
+
 ## **HR_group**
     - Phone: +49 40 8998-2844
     - Fax: +49 40 8998-1905
     - hr-group@xfel.eu
+
 ## Useful pages about [XFEL](https://www.xfel.eu/facility/instruments/fxe/index_eng.html)
     - [Organization](https://www.xfel.eu/sites/sites_custom/site_xfel/content/e35152/e52368/e52370/xfel_file66145/Visio-Organigram180701_eng.pdf)
         - which shows you all the facility of the XFEL, which is good to have a whole map of all the facilities and headers for all the parts. 

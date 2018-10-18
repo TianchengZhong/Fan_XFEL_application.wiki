@@ -18,6 +18,7 @@ There is some useful information about each group: Program introduction; Group m
 4. X-Ray Optics
 5. Vacuum
 6. X-Ray Photon Diagnostics
+    - [presentation](http://www-carat.gsi.de/CARAT01/CARAT01Talks/Gruenert.pdf)
 7. Photon Systems Project Office
 ### Scientific Instruments and Equipment
 1. Scientific Group [FXE](https://www.xfel.eu/facility/instruments/fxe/index_eng.html)

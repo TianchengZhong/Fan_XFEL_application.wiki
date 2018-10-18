@@ -1,6 +1,6 @@
 ## Useful pages about [XFEL](https://www.xfel.eu/facility/instruments/fxe/index_eng.html)
 ## [Groups](https://www.xfel.eu/organization/scientific_and_technical_groups/index_eng.html)
-There is some useful information about each group: Program introduction; Group member; Publication and so on...
+There is some useful information about each group: Program introduction; Group member; Publication and so on... Personally, publications and the description of the instruments or aims are good accesses to have the idea about what field to apply.
 ### Photon Beam Systems
 1. Undulator Systems
 2. Simulation of Photon Fields
